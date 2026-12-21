@@ -19,6 +19,22 @@
     5,
     6
    ]
+  },
+  {
+   "id": 2,
+   "title": {
+    "ko": "챕터 2 · 세계의 풍경",
+    "en": "Chapter 2 · Scenes of the World",
+    "ja": "チャプター2・世界の風景"
+   },
+   "stages": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
   }
  ],
  "stages": [
@@ -870,6 +886,858 @@
       "ko": "사다리",
       "en": "Ladder",
       "ja": "はしご"
+     }
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "chapter": 2,
+   "theme": "hanok",
+   "difficulty": {
+    "level": 2,
+    "label": {
+     "ko": "초중급",
+     "en": "Easy+",
+     "ja": "初中級"
+    }
+   },
+   "title": {
+    "ko": "벚꽃 만개한 한옥 마당",
+    "en": "Hanok Courtyard in Full Bloom",
+    "ja": "桜満開の韓屋の中庭"
+   },
+   "subtitle": {
+    "ko": "흩날리는 벚꽃잎과 처마 끝 등불이 어우러진 봄날의 한옥",
+    "en": "A spring afternoon of drifting petals and lanterns under the hanok eaves",
+    "ja": "舞い散る花びらと軒先の灯りがなじむ春の韓屋"
+   },
+   "imageA": "assets/stages/stage-7-a.jpg",
+   "imageB": "assets/stages/stage-7-b.jpg",
+   "thumb": "assets/thumbs/stage-7.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.18229,
+     "y": 0.49653,
+     "rx": 0.02604,
+     "ry": 0.03472,
+     "label": {
+      "ko": "빨간 새",
+      "en": "Red cardinal",
+      "ja": "赤い鳥"
+     }
+    },
+    {
+     "x": 0.42318,
+     "y": 0.88137,
+     "rx": 0.05078,
+     "ry": 0.04572,
+     "label": {
+      "ko": "연못 물고기",
+      "en": "Pond fish",
+      "ja": "池の魚"
+     }
+    },
+    {
+     "x": 0.71094,
+     "y": 0.47569,
+     "rx": 0.03646,
+     "ry": 0.05787,
+     "label": {
+      "ko": "왼쪽 등불",
+      "en": "Left porch lantern",
+      "ja": "左の灯籠"
+     }
+    },
+    {
+     "x": 0.86155,
+     "y": 0.70891,
+     "rx": 0.04905,
+     "ry": 0.03762,
+     "label": {
+      "ko": "마루의 고양이",
+      "en": "Cat on the veranda",
+      "ja": "縁側の猫"
+     }
+    },
+    {
+     "x": 0.54167,
+     "y": 0.64062,
+     "rx": 0.03819,
+     "ry": 0.03646,
+     "label": {
+      "ko": "노란 자전거",
+      "en": "Yellow bicycle",
+      "ja": "黄色い自転車"
+     }
+    },
+    {
+     "x": 0.39019,
+     "y": 0.68229,
+     "rx": 0.02995,
+     "ry": 0.0353,
+     "label": {
+      "ko": "빨간 물뿌리개",
+      "en": "Red watering can",
+      "ja": "赤いじょうろ"
+     }
+    },
+    {
+     "x": 0.32118,
+     "y": 0.66146,
+     "rx": 0.03125,
+     "ry": 0.06424,
+     "label": {
+      "ko": "파란 도자기 화병",
+      "en": "Blue porcelain vase",
+      "ja": "青い陶磁器の花瓶"
+     }
+    },
+    {
+     "x": 0.84115,
+     "y": 0.761,
+     "rx": 0.03125,
+     "ry": 0.03993,
+     "label": {
+      "ko": "노란 장화",
+      "en": "Yellow rain boots",
+      "ja": "黄色い長靴"
+     }
+    },
+    {
+     "x": 0.06641,
+     "y": 0.85475,
+     "rx": 0.04818,
+     "ry": 0.10475,
+     "label": {
+      "ko": "빨간 석등",
+      "en": "Red stone lantern",
+      "ja": "赤い石灯籠"
+     }
+    },
+    {
+     "x": 0.92057,
+     "y": 0.43924,
+     "rx": 0.0421,
+     "ry": 0.05613,
+     "label": {
+      "ko": "오른쪽 등불",
+      "en": "Right porch lantern",
+      "ja": "右の灯籠"
+     }
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "chapter": 2,
+   "theme": "coralreef",
+   "difficulty": {
+    "level": 2,
+    "label": {
+     "ko": "초중급",
+     "en": "Easy+",
+     "ja": "初中級"
+    }
+   },
+   "title": {
+    "ko": "산호초 해변 스노클링",
+    "en": "Coral Reef Snorkeling Beach",
+    "ja": "サンゴ礁のビーチでスノーケリング"
+   },
+   "subtitle": {
+    "ko": "에메랄드빛 바다와 산호초, 여름 햇살이 반짝이는 해변",
+    "en": "Turquoise water, coral gardens and a summer beach glinting in the sun",
+    "ja": "エメラルドの海とサンゴ礁、夏の日差しがきらめくビーチ"
+   },
+   "imageA": "assets/stages/stage-8-a.jpg",
+   "imageB": "assets/stages/stage-8-b.jpg",
+   "thumb": "assets/thumbs/stage-8.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.08377,
+     "y": 0.52315,
+     "rx": 0.04123,
+     "ry": 0.13773,
+     "label": {
+      "ko": "파란 서핑보드",
+      "en": "Blue surfboard",
+      "ja": "青いサーフボード"
+     }
+    },
+    {
+     "x": 0.19227,
+     "y": 0.51042,
+     "rx": 0.08984,
+     "ry": 0.06597,
+     "label": {
+      "ko": "비치 파라솔",
+      "en": "Beach umbrella",
+      "ja": "ビーチパラソル"
+     }
+    },
+    {
+     "x": 0.19358,
+     "y": 0.78125,
+     "rx": 0.03472,
+     "ry": 0.0463,
+     "label": {
+      "ko": "비치볼",
+      "en": "Beach ball",
+      "ja": "ビーチボール"
+     }
+    },
+    {
+     "x": 0.72743,
+     "y": 0.19907,
+     "rx": 0.04861,
+     "ry": 0.06134,
+     "label": {
+      "ko": "앵무새",
+      "en": "Parrot",
+      "ja": "オウム"
+     }
+    },
+    {
+     "x": 0.56597,
+     "y": 0.92245,
+     "rx": 0.03299,
+     "ry": 0.03472,
+     "label": {
+      "ko": "보라 불가사리",
+      "en": "Purple starfish",
+      "ja": "紫のヒトデ"
+     }
+    },
+    {
+     "x": 0.44835,
+     "y": 0.57812,
+     "rx": 0.11849,
+     "ry": 0.06655,
+     "label": {
+      "ko": "빨간 나룻배",
+      "en": "Red rowboat",
+      "ja": "赤いボート"
+     }
+    },
+    {
+     "x": 0.09766,
+     "y": 0.78993,
+     "rx": 0.06207,
+     "ry": 0.07465,
+     "label": {
+      "ko": "파란 아이스박스",
+      "en": "Blue cooler",
+      "ja": "青いクーラーボックス"
+     }
+    },
+    {
+     "x": 0.44358,
+     "y": 0.89988,
+     "rx": 0.05816,
+     "ry": 0.05729,
+     "label": {
+      "ko": "보라 오리발",
+      "en": "Purple flippers",
+      "ja": "紫のフィン"
+     }
+    },
+    {
+     "x": 0.26259,
+     "y": 0.8478,
+     "rx": 0.03168,
+     "ry": 0.03762,
+     "label": {
+      "ko": "빨간 카메라",
+      "en": "Red camera",
+      "ja": "赤いカメラ"
+     }
+    },
+    {
+     "x": 0.68793,
+     "y": 0.75694,
+     "rx": 0.03255,
+     "ry": 0.03472,
+     "label": {
+      "ko": "분홍 물고기",
+      "en": "Pink fish",
+      "ja": "ピンクの魚"
+     }
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "chapter": 2,
+   "theme": "alpinestation",
+   "difficulty": {
+    "level": 3,
+    "label": {
+     "ko": "중급",
+     "en": "Medium",
+     "ja": "中級"
+    }
+   },
+   "title": {
+    "ko": "알프스 설원 산악 기차역",
+    "en": "Alpine Snowy Mountain Railway Station",
+    "ja": "アルプス雪景色の山岳駅"
+   },
+   "subtitle": {
+    "ko": "눈 덮인 봉우리 아래 증기를 내뿜는 산악 열차와 아늑한 목조 역",
+    "en": "A mountain train puffs steam below snowy peaks at a cozy timber station",
+    "ja": "雪の峰の下、湯気を上げる山岳列車とぬくもりのある木造駅"
+   },
+   "imageA": "assets/stages/stage-9-a.jpg",
+   "imageB": "assets/stages/stage-9-b.jpg",
+   "thumb": "assets/thumbs/stage-9.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.24523,
+     "y": 0.61111,
+     "rx": 0.05859,
+     "ry": 0.06713,
+     "label": {
+      "ko": "초록 기관차",
+      "en": "Green locomotive",
+      "ja": "緑の機関車"
+     }
+    },
+    {
+     "x": 0.66753,
+     "y": 0.5081,
+     "rx": 0.02691,
+     "ry": 0.05093,
+     "label": {
+      "ko": "파란 스위스 국기",
+      "en": "Blue Swiss flag",
+      "ja": "青いスイス国旗"
+     }
+    },
+    {
+     "x": 0.78299,
+     "y": 0.58738,
+     "rx": 0.03038,
+     "ry": 0.05498,
+     "label": {
+      "ko": "빨간 뻐꾸기 시계",
+      "en": "Red cuckoo clock",
+      "ja": "赤いカッコウ時計"
+     }
+    },
+    {
+     "x": 0.61849,
+     "y": 0.18808,
+     "rx": 0.03516,
+     "ry": 0.03472,
+     "label": {
+      "ko": "패러글라이더",
+      "en": "Paraglider",
+      "ja": "パラグライダー"
+     }
+    },
+    {
+     "x": 0.34896,
+     "y": 0.75984,
+     "rx": 0.02691,
+     "ry": 0.05613,
+     "label": {
+      "ko": "눈사람 빨간 모자",
+      "en": "Snowman's red hat",
+      "ja": "雪だるまの赤い帽子"
+     }
+    },
+    {
+     "x": 0.85417,
+     "y": 0.79861,
+     "rx": 0.05816,
+     "ry": 0.05787,
+     "label": {
+      "ko": "파란 나무통",
+      "en": "Blue barrels",
+      "ja": "青い樽"
+     }
+    },
+    {
+     "x": 0.1441,
+     "y": 0.83507,
+     "rx": 0.02604,
+     "ry": 0.03472,
+     "label": {
+      "ko": "파란 새",
+      "en": "Blue bird",
+      "ja": "青い鳥"
+     }
+    },
+    {
+     "x": 0.77517,
+     "y": 0.78009,
+     "rx": 0.03819,
+     "ry": 0.08681,
+     "label": {
+      "ko": "빨간 썰매",
+      "en": "Red sleds",
+      "ja": "赤いそり"
+     }
+    },
+    {
+     "x": 0.32943,
+     "y": 0.93229,
+     "rx": 0.04557,
+     "ry": 0.04919,
+     "label": {
+      "ko": "파란 나무 상자",
+      "en": "Blue crate",
+      "ja": "青い木箱"
+     }
+    },
+    {
+     "x": 0.59201,
+     "y": 0.62847,
+     "rx": 0.02604,
+     "ry": 0.04282,
+     "label": {
+      "ko": "크리스마스 리스",
+      "en": "Christmas wreath",
+      "ja": "クリスマスリース"
+     }
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "chapter": 2,
+   "theme": "autumnpark",
+   "difficulty": {
+    "level": 3,
+    "label": {
+     "ko": "중급",
+     "en": "Medium",
+     "ja": "中級"
+    }
+   },
+   "title": {
+    "ko": "가을 단풍 공원 산책",
+    "en": "Autumn Maple Park Stroll",
+    "ja": "秋の紅葉公園さんぽ"
+   },
+   "subtitle": {
+    "ko": "울긋불긋 단풍길을 따라 연못과 커피 카트가 있는 가을 공원",
+    "en": "A winding path through blazing maples, with a pond and a coffee cart",
+    "ja": "色とりどりの紅葉の小道、池とコーヒーカートのある秋の公園"
+   },
+   "imageA": "assets/stages/stage-10-a.jpg",
+   "imageB": "assets/stages/stage-10-b.jpg",
+   "thumb": "assets/thumbs/stage-10.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.72743,
+     "y": 0.22743,
+     "rx": 0.11979,
+     "ry": 0.07118,
+     "label": {
+      "ko": "초록 정자 지붕",
+      "en": "Green pavilion roof",
+      "ja": "緑の東屋の屋根"
+     }
+    },
+    {
+     "x": 0.26736,
+     "y": 0.58044,
+     "rx": 0.02691,
+     "ry": 0.03472,
+     "label": {
+      "ko": "보라 호박",
+      "en": "Purple pumpkin",
+      "ja": "紫のかぼちゃ"
+     }
+    },
+    {
+     "x": 0.45182,
+     "y": 0.1441,
+     "rx": 0.05165,
+     "ry": 0.0897,
+     "label": {
+      "ko": "분홍 하트 연",
+      "en": "Pink heart kite",
+      "ja": "ピンクのハート凧"
+     }
+    },
+    {
+     "x": 0.86068,
+     "y": 0.43866,
+     "rx": 0.07509,
+     "ry": 0.03588,
+     "label": {
+      "ko": "초록 천막",
+      "en": "Green awning",
+      "ja": "緑の日よけ"
+     }
+    },
+    {
+     "x": 0.76997,
+     "y": 0.7853,
+     "rx": 0.05469,
+     "ry": 0.06887,
+     "label": {
+      "ko": "백조",
+      "en": "White swan",
+      "ja": "白鳥"
+     }
+    },
+    {
+     "x": 0.6849,
+     "y": 0.61111,
+     "rx": 0.1033,
+     "ry": 0.06829,
+     "label": {
+      "ko": "청록 다리",
+      "en": "Turquoise bridge",
+      "ja": "ターコイズの橋"
+     }
+    },
+    {
+     "x": 0.14714,
+     "y": 0.72859,
+     "rx": 0.13411,
+     "ry": 0.06192,
+     "label": {
+      "ko": "파란 체크 돗자리",
+      "en": "Blue checkered blanket",
+      "ja": "青いチェックのシート"
+     }
+    },
+    {
+     "x": 0.54427,
+     "y": 0.63368,
+     "rx": 0.07465,
+     "ry": 0.25637,
+     "label": {
+      "ko": "가로등과 자전거",
+      "en": "Lamp post & bicycle",
+      "ja": "街灯と自転車"
+     }
+    },
+    {
+     "x": 0.42578,
+     "y": 0.46644,
+     "rx": 0.02604,
+     "ry": 0.09954,
+     "label": {
+      "ko": "빨간 가로등",
+      "en": "Red lamp post",
+      "ja": "赤い街灯"
+     }
+    },
+    {
+     "x": 0.83681,
+     "y": 0.50868,
+     "rx": 0.02951,
+     "ry": 0.03472,
+     "label": {
+      "ko": "빨간 에스프레소 머신",
+      "en": "Red espresso machine",
+      "ja": "赤いエスプレッソマシン"
+     }
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "chapter": 2,
+   "theme": "dutchvillage",
+   "difficulty": {
+    "level": 3,
+    "label": {
+     "ko": "중급",
+     "en": "Medium",
+     "ja": "中級"
+    }
+   },
+   "title": {
+    "ko": "네덜란드 풍차·튤립 마을",
+    "en": "Dutch Windmill & Tulip Village",
+    "ja": "オランダの風車とチューリップの村"
+   },
+   "subtitle": {
+    "ko": "운하 위로 도개교가 내려앉고 튤립 밭이 끝없이 펼쳐진 봄 마을",
+    "en": "A drawbridge over the canal, turning windmills and endless tulip fields",
+    "ja": "運河に架かる跳ね橋、回る風車、どこまでも続くチューリップ畑"
+   },
+   "imageA": "assets/stages/stage-11-a.jpg",
+   "imageB": "assets/stages/stage-11-b.jpg",
+   "thumb": "assets/thumbs/stage-11.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.30859,
+     "y": 0.21586,
+     "rx": 0.10981,
+     "ry": 0.14525,
+     "label": {
+      "ko": "빨간 풍차 날개",
+      "en": "Red windmill sails",
+      "ja": "赤い風車の羽根"
+     }
+    },
+    {
+     "x": 0.68142,
+     "y": 0.65451,
+     "rx": 0.05816,
+     "ry": 0.12674,
+     "label": {
+      "ko": "빨간 돛단배",
+      "en": "Red sailboat",
+      "ja": "赤いヨット"
+     }
+    },
+    {
+     "x": 0.44141,
+     "y": 0.42361,
+     "rx": 0.04123,
+     "ry": 0.0625,
+     "label": {
+      "ko": "노란 꽃나무",
+      "en": "Yellow blossom tree",
+      "ja": "黄色い花の木"
+     }
+    },
+    {
+     "x": 0.27257,
+     "y": 0.54109,
+     "rx": 0.04601,
+     "ry": 0.0353,
+     "label": {
+      "ko": "노란 보트",
+      "en": "Yellow rowboat",
+      "ja": "黄色いボート"
+     }
+    },
+    {
+     "x": 0.30252,
+     "y": 0.61111,
+     "rx": 0.03863,
+     "ry": 0.03472,
+     "label": {
+      "ko": "빨간 자전거",
+      "en": "Red bicycle",
+      "ja": "赤い自転車"
+     }
+    },
+    {
+     "x": 0.77691,
+     "y": 0.53877,
+     "rx": 0.02604,
+     "ry": 0.04572,
+     "label": {
+      "ko": "빨간 문",
+      "en": "Red door",
+      "ja": "赤いドア"
+     }
+    },
+    {
+     "x": 0.7079,
+     "y": 0.49248,
+     "rx": 0.05252,
+     "ry": 0.03472,
+     "label": {
+      "ko": "분홍 빨래",
+      "en": "Pink laundry",
+      "ja": "ピンクの洗濯物"
+     }
+    },
+    {
+     "x": 0.5829,
+     "y": 0.72512,
+     "rx": 0.03863,
+     "ry": 0.04109,
+     "label": {
+      "ko": "분홍 오리",
+      "en": "Pink ducks",
+      "ja": "ピンクのアヒル"
+     }
+    },
+    {
+     "x": 0.65148,
+     "y": 0.83912,
+     "rx": 0.05946,
+     "ry": 0.05093,
+     "label": {
+      "ko": "빨간 나막신",
+      "en": "Red clogs",
+      "ja": "赤い木靴"
+     }
+    },
+    {
+     "x": 0.88759,
+     "y": 0.8559,
+     "rx": 0.06207,
+     "ry": 0.03877,
+     "label": {
+      "ko": "파란 꽃다발",
+      "en": "Blue tulip bouquets",
+      "ja": "青いチューリップの花束"
+     }
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "chapter": 2,
+   "theme": "sahara",
+   "difficulty": {
+    "level": 4,
+    "label": {
+     "ko": "중상급",
+     "en": "Medium+",
+     "ja": "中上級"
+    }
+   },
+   "title": {
+    "ko": "사하라 별빛 오아시스 캠프",
+    "en": "Sahara Starlit Oasis Camp",
+    "ja": "サハラの星空オアシスキャンプ"
+   },
+   "subtitle": {
+    "ko": "은하수 아래 모닥불이 타오르는 사막 오아시스의 밤",
+    "en": "Campfire glow beneath the Milky Way at a desert oasis camp",
+    "ja": "天の川の下、焚き火が揺れる砂漠のオアシスの夜"
+   },
+   "imageA": "assets/stages/stage-12-a.jpg",
+   "imageB": "assets/stages/stage-12-b.jpg",
+   "thumb": "assets/thumbs/stage-12.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.74132,
+     "y": 0.12326,
+     "rx": 0.05469,
+     "ry": 0.07002,
+     "label": {
+      "ko": "보름달",
+      "en": "Full moon",
+      "ja": "満月"
+     }
+    },
+    {
+     "x": 0.32205,
+     "y": 0.68519,
+     "rx": 0.09722,
+     "ry": 0.07986,
+     "label": {
+      "ko": "오아시스의 배",
+      "en": "Boat on the oasis",
+      "ja": "オアシスの小舟"
+     }
+    },
+    {
+     "x": 0.62587,
+     "y": 0.73322,
+     "rx": 0.04688,
+     "ry": 0.09896,
+     "label": {
+      "ko": "파란 모닥불",
+      "en": "Blue campfire",
+      "ja": "青い焚き火"
+     }
+    },
+    {
+     "x": 0.80165,
+     "y": 0.85764,
+     "rx": 0.05686,
+     "ry": 0.05324,
+     "label": {
+      "ko": "보라 쿠션",
+      "en": "Purple pouf",
+      "ja": "紫のクッション"
+     }
+    },
+    {
+     "x": 0.0599,
+     "y": 0.8015,
+     "rx": 0.04688,
+     "ry": 0.07118,
+     "label": {
+      "ko": "파란 도자기 항아리",
+      "en": "Blue porcelain jar",
+      "ja": "青い陶磁器の壺"
+     }
+    },
+    {
+     "x": 0.875,
+     "y": 0.77199,
+     "rx": 0.0408,
+     "ry": 0.06366,
+     "label": {
+      "ko": "파란 기타",
+      "en": "Blue guitar",
+      "ja": "青いギター"
+     }
+    },
+    {
+     "x": 0.92144,
+     "y": 0.89757,
+     "rx": 0.06033,
+     "ry": 0.06539,
+     "label": {
+      "ko": "초록 등불",
+      "en": "Green lantern",
+      "ja": "緑のランタン"
+     }
+    },
+    {
+     "x": 0.23698,
+     "y": 0.81424,
+     "rx": 0.03559,
+     "ry": 0.0515,
+     "label": {
+      "ko": "빨간 찻주전자",
+      "en": "Red teapot",
+      "ja": "赤いティーポット"
+     }
+    },
+    {
+     "x": 0.52431,
+     "y": 0.79051,
+     "rx": 0.03299,
+     "ry": 0.03819,
+     "label": {
+      "ko": "빨간 주전자",
+      "en": "Red kettle",
+      "ja": "赤いやかん"
+     }
+    },
+    {
+     "x": 0.50911,
+     "y": 0.52373,
+     "rx": 0.03516,
+     "ry": 0.03472,
+     "label": {
+      "ko": "초록 망원경",
+      "en": "Green telescope",
+      "ja": "緑の望遠鏡"
      }
     }
    ]
