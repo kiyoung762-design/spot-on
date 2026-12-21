@@ -1,0 +1,878 @@
+{
+ "version": 2,
+ "game": "SPOT ON",
+ "spotsPerStage": 10,
+ "totalPlanned": 30,
+ "chapters": [
+  {
+   "id": 1,
+   "title": {
+    "ko": "챕터 1 · 햇살과 상상",
+    "en": "Chapter 1 · Sunlight & Wonder",
+    "ja": "チャプター1・陽だまりと想像"
+   },
+   "stages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "id": 1,
+   "chapter": 1,
+   "theme": "bakery",
+   "difficulty": {
+    "level": 1,
+    "label": {
+     "ko": "초급",
+     "en": "Easy",
+     "ja": "初級"
+    }
+   },
+   "title": {
+    "ko": "햇살 가득 베이커리 카페",
+    "en": "Sunlit Bakery Café",
+    "ja": "陽だまりのベーカリーカフェ"
+   },
+   "subtitle": {
+    "ko": "창가 자리에 앉은 고양이와 갓 구운 빵 냄새",
+    "en": "A sleepy cat by the window and the smell of fresh bread",
+    "ja": "窓辺で眠る猫と焼きたてパンの香り"
+   },
+   "imageA": "assets/stages/stage-1-a.jpg",
+   "imageB": "assets/stages/stage-1-b.jpg",
+   "thumb": "assets/thumbs/stage-1.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.58854,
+     "y": 0.68981,
+     "rx": 0.03125,
+     "ry": 0.03472,
+     "label": {
+      "ko": "라떼 아트",
+      "en": "Latte art",
+      "ja": "ラテアート"
+     }
+    },
+    {
+     "x": 0.73351,
+     "y": 0.77373,
+     "rx": 0.0599,
+     "ry": 0.05266,
+     "label": {
+      "ko": "접시 위 빵",
+      "en": "Pastry on the plate",
+      "ja": "お皿のペストリー"
+     }
+    },
+    {
+     "x": 0.77387,
+     "y": 0.44792,
+     "rx": 0.02604,
+     "ry": 0.03472,
+     "label": {
+      "ko": "컵케이크",
+      "en": "Cupcake",
+      "ja": "カップケーキ"
+     }
+    },
+    {
+     "x": 0.35764,
+     "y": 0.34722,
+     "rx": 0.03646,
+     "ry": 0.05787,
+     "label": {
+      "ko": "창가의 새",
+      "en": "Bird at the window",
+      "ja": "窓辺の小鳥"
+     }
+    },
+    {
+     "x": 0.39583,
+     "y": 0.76505,
+     "rx": 0.02778,
+     "ry": 0.05671,
+     "label": {
+      "ko": "고양이 목걸이",
+      "en": "Cat's collar",
+      "ja": "猫の首輪"
+     }
+    },
+    {
+     "x": 0.92925,
+     "y": 0.47049,
+     "rx": 0.05773,
+     "ry": 0.04919,
+     "label": {
+      "ko": "유리 돔 케이크",
+      "en": "Cake under glass",
+      "ja": "ガラスドームのケーキ"
+     }
+    },
+    {
+     "x": 0.69575,
+     "y": 0.71354,
+     "rx": 0.0421,
+     "ry": 0.05845,
+     "label": {
+      "ko": "선인장 화분",
+      "en": "Succulent pot",
+      "ja": "サボテンの鉢"
+     }
+    },
+    {
+     "x": 0.81163,
+     "y": 0.67998,
+     "rx": 0.06597,
+     "ry": 0.04225,
+     "label": {
+      "ko": "책 더미",
+      "en": "Stack of books",
+      "ja": "本の積み重ね"
+     }
+    },
+    {
+     "x": 0.23915,
+     "y": 0.25868,
+     "rx": 0.06901,
+     "ry": 0.0434,
+     "label": {
+      "ko": "거리 차양",
+      "en": "Street awning",
+      "ja": "通りの日よけ"
+     }
+    },
+    {
+     "x": 0.96918,
+     "y": 0.13657,
+     "rx": 0.04036,
+     "ry": 0.04167,
+     "label": {
+      "ko": "펜던트 조명",
+      "en": "Pendant lamp",
+      "ja": "ペンダントランプ"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "chapter": 1,
+   "theme": "nightmarket",
+   "difficulty": {
+    "level": 2,
+    "label": {
+     "ko": "초중급",
+     "en": "Easy+",
+     "ja": "初中級"
+    }
+   },
+   "title": {
+    "ko": "별빛 야시장 포장마차 골목",
+    "en": "Starlit Night Market Alley",
+    "ja": "星空の夜市横丁"
+   },
+   "subtitle": {
+    "ko": "군침 도는 냄새와 형형색색 등불이 가득한 골목",
+    "en": "A glowing alley full of sizzling snacks and lanterns",
+    "ja": "香ばしい匂いと色とりどりの提灯が灯る路地"
+   },
+   "imageA": "assets/stages/stage-2-a.jpg",
+   "imageB": "assets/stages/stage-2-b.jpg",
+   "thumb": "assets/thumbs/stage-2.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.64149,
+     "y": 0.74711,
+     "rx": 0.02778,
+     "ry": 0.0353,
+     "label": {
+      "ko": "고양이 스카프",
+      "en": "Cat's bandana",
+      "ja": "猫のバンダナ"
+     }
+    },
+    {
+     "x": 0.89844,
+     "y": 0.79398,
+     "rx": 0.09375,
+     "ry": 0.09606,
+     "label": {
+      "ko": "자전거",
+      "en": "Bicycle",
+      "ja": "自転車"
+     }
+    },
+    {
+     "x": 0.53776,
+     "y": 0.20718,
+     "rx": 0.03602,
+     "ry": 0.0463,
+     "label": {
+      "ko": "천장 등불",
+      "en": "Hanging lantern",
+      "ja": "吊り提灯"
+     }
+    },
+    {
+     "x": 0.773,
+     "y": 0.51852,
+     "rx": 0.02604,
+     "ry": 0.03472,
+     "label": {
+      "ko": "과일 주스 믹서",
+      "en": "Blender juice",
+      "ja": "ジュースのミキサー"
+     }
+    },
+    {
+     "x": 0.09028,
+     "y": 0.81366,
+     "rx": 0.04167,
+     "ry": 0.0463,
+     "label": {
+      "ko": "접시 더미",
+      "en": "Stack of plates",
+      "ja": "お皿の山"
+     }
+    },
+    {
+     "x": 0.08507,
+     "y": 0.45139,
+     "rx": 0.05295,
+     "ry": 0.08796,
+     "label": {
+      "ko": "큰 등불",
+      "en": "Big lantern",
+      "ja": "大きな提灯"
+     }
+    },
+    {
+     "x": 0.25043,
+     "y": 0.2581,
+     "rx": 0.03689,
+     "ry": 0.04861,
+     "label": {
+      "ko": "동그란 전구",
+      "en": "Round lamp",
+      "ja": "丸いランプ"
+     }
+    },
+    {
+     "x": 0.7947,
+     "y": 0.45081,
+     "rx": 0.02604,
+     "ry": 0.03472,
+     "label": {
+      "ko": "매달린 수박",
+      "en": "Hanging melon",
+      "ja": "吊られたメロン"
+     }
+    },
+    {
+     "x": 0.68056,
+     "y": 0.19387,
+     "rx": 0.03646,
+     "ry": 0.09433,
+     "label": {
+      "ko": "네온 간판",
+      "en": "Neon sign",
+      "ja": "ネオン看板"
+     }
+    },
+    {
+     "x": 0.16406,
+     "y": 0.30266,
+     "rx": 0.17448,
+     "ry": 0.11632,
+     "label": {
+      "ko": "포장마차 천막",
+      "en": "Stall awning",
+      "ja": "屋台の日よけ"
+     }
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "chapter": 1,
+   "theme": "magicstudy",
+   "difficulty": {
+    "level": 3,
+    "label": {
+     "ko": "중급",
+     "en": "Medium",
+     "ja": "中級"
+    }
+   },
+   "title": {
+    "ko": "마법의 숲속 오두막 서재",
+    "en": "Enchanted Forest Cabin Study",
+    "ja": "魔法の森の小屋の書斎"
+   },
+   "subtitle": {
+    "ko": "수정 구슬과 마법책이 반짝이는 비밀 서재",
+    "en": "A secret study where crystal balls and spellbooks glow",
+    "ja": "水晶玉と魔導書がきらめく秘密の書斎"
+   },
+   "imageA": "assets/stages/stage-3-a.jpg",
+   "imageB": "assets/stages/stage-3-b.jpg",
+   "thumb": "assets/thumbs/stage-3.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.38281,
+     "y": 0.6522,
+     "rx": 0.05122,
+     "ry": 0.06887,
+     "label": {
+      "ko": "부엉이 모자",
+      "en": "Owl's hat",
+      "ja": "フクロウの帽子"
+     }
+    },
+    {
+     "x": 0.31641,
+     "y": 0.62731,
+     "rx": 0.04731,
+     "ry": 0.07407,
+     "label": {
+      "ko": "벽난로 불꽃",
+      "en": "Fireplace flames",
+      "ja": "暖炉の炎"
+     }
+    },
+    {
+     "x": 0.72352,
+     "y": 0.71817,
+     "rx": 0.05599,
+     "ry": 0.07002,
+     "label": {
+      "ko": "가마솥 물약",
+      "en": "Cauldron brew",
+      "ja": "大釜の薬"
+     }
+    },
+    {
+     "x": 0.69748,
+     "y": 0.3235,
+     "rx": 0.03082,
+     "ry": 0.04456,
+     "label": {
+      "ko": "창밖 달",
+      "en": "Moon in the window",
+      "ja": "窓の月"
+     }
+    },
+    {
+     "x": 0.86155,
+     "y": 0.64873,
+     "rx": 0.11328,
+     "ry": 0.14178,
+     "label": {
+      "ko": "안락의자",
+      "en": "Armchair",
+      "ja": "安楽椅子"
+     }
+    },
+    {
+     "x": 0.55599,
+     "y": 0.48785,
+     "rx": 0.03168,
+     "ry": 0.06308,
+     "label": {
+      "ko": "걸린 빗자루",
+      "en": "Hanging broom",
+      "ja": "掛けられた箒"
+     }
+    },
+    {
+     "x": 0.44531,
+     "y": 0.6088,
+     "rx": 0.0408,
+     "ry": 0.04977,
+     "label": {
+      "ko": "수정 구슬",
+      "en": "Crystal ball",
+      "ja": "水晶玉"
+     }
+    },
+    {
+     "x": 0.875,
+     "y": 0.83623,
+     "rx": 0.06597,
+     "ry": 0.07812,
+     "label": {
+      "ko": "러그 위 고양이",
+      "en": "Cat on the rug",
+      "ja": "ラグの猫"
+     }
+    },
+    {
+     "x": 0.57292,
+     "y": 0.91204,
+     "rx": 0.05469,
+     "ry": 0.04282,
+     "label": {
+      "ko": "슬리퍼",
+      "en": "Slippers",
+      "ja": "スリッパ"
+     }
+    },
+    {
+     "x": 0.77344,
+     "y": 0.46007,
+     "rx": 0.03038,
+     "ry": 0.05035,
+     "label": {
+      "ko": "숲속 사슴",
+      "en": "Deer in the forest",
+      "ja": "森の鹿"
+     }
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "chapter": 1,
+   "theme": "mediterranean",
+   "difficulty": {
+    "level": 3,
+    "label": {
+     "ko": "중급",
+     "en": "Medium",
+     "ja": "中級"
+    }
+   },
+   "title": {
+    "ko": "지중해 해변 테라스 카페",
+    "en": "Mediterranean Seaside Terrace",
+    "ja": "地中海の海辺のテラスカフェ"
+   },
+   "subtitle": {
+    "ko": "파란 바다와 하얀 벽, 햇살 가득한 테라스",
+    "en": "White walls, blue sea and a sun-drenched terrace",
+    "ja": "青い海と白い壁、日差しあふれるテラス"
+   },
+   "imageA": "assets/stages/stage-4-a.jpg",
+   "imageB": "assets/stages/stage-4-b.jpg",
+   "thumb": "assets/thumbs/stage-4.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.88021,
+     "y": 0.35706,
+     "rx": 0.03212,
+     "ry": 0.07465,
+     "label": {
+      "ko": "돛단배",
+      "en": "Sailboat",
+      "ja": "ヨット"
+     }
+    },
+    {
+     "x": 0.71094,
+     "y": 0.65741,
+     "rx": 0.06424,
+     "ry": 0.06829,
+     "label": {
+      "ko": "꽃병 꽃",
+      "en": "Flowers in the vase",
+      "ja": "花瓶の花"
+     }
+    },
+    {
+     "x": 0.40929,
+     "y": 0.43403,
+     "rx": 0.10807,
+     "ry": 0.06829,
+     "label": {
+      "ko": "파라솔",
+      "en": "Parasol",
+      "ja": "パラソル"
+     }
+    },
+    {
+     "x": 0.92665,
+     "y": 0.80324,
+     "rx": 0.03516,
+     "ry": 0.07639,
+     "label": {
+      "ko": "빨랫줄 앞치마",
+      "en": "Apron on the line",
+      "ja": "物干しのエプロン"
+     }
+    },
+    {
+     "x": 0.58811,
+     "y": 0.7419,
+     "rx": 0.03342,
+     "ry": 0.05903,
+     "label": {
+      "ko": "테이블 음료",
+      "en": "Drink on the table",
+      "ja": "テーブルの飲み物"
+     }
+    },
+    {
+     "x": 0.26866,
+     "y": 0.23958,
+     "rx": 0.05859,
+     "ry": 0.09606,
+     "label": {
+      "ko": "창문 셔터",
+      "en": "Window shutters",
+      "ja": "窓のシャッター"
+     }
+    },
+    {
+     "x": 0.57205,
+     "y": 0.21354,
+     "rx": 0.06076,
+     "ry": 0.0353,
+     "label": {
+      "ko": "교회 돔",
+      "en": "Church dome",
+      "ja": "教会のドーム"
+     }
+    },
+    {
+     "x": 0.42578,
+     "y": 0.64005,
+     "rx": 0.11241,
+     "ry": 0.08796,
+     "label": {
+      "ko": "선베드",
+      "en": "Sun lounger",
+      "ja": "サンベッド"
+     }
+    },
+    {
+     "x": 0.23915,
+     "y": 0.42188,
+     "rx": 0.03082,
+     "ry": 0.06192,
+     "label": {
+      "ko": "항아리",
+      "en": "Clay jug",
+      "ja": "壺"
+     }
+    },
+    {
+     "x": 0.28776,
+     "y": 0.58044,
+     "rx": 0.04557,
+     "ry": 0.04572,
+     "label": {
+      "ko": "벽 랜턴",
+      "en": "Wall lantern",
+      "ja": "壁のランタン"
+     }
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "chapter": 1,
+   "theme": "retroshop",
+   "difficulty": {
+    "level": 4,
+    "label": {
+     "ko": "중상급",
+     "en": "Medium+",
+     "ja": "中上級"
+    }
+   },
+   "title": {
+    "ko": "추억의 90년대 만화방",
+    "en": "Nostalgic 90s Comic Shop",
+    "ja": "懐かしの90年代漫画喫茶"
+   },
+   "subtitle": {
+    "ko": "오락기와 붐박스, 뽑기 기계가 있는 그 시절 문방구",
+    "en": "Arcade cabinet, boombox and gumball machine — a 90s time capsule",
+    "ja": "ゲーセンとラジカセ、ガチャガチャがあるあの頃の文房具屋"
+   },
+   "imageA": "assets/stages/stage-5-a.jpg",
+   "imageB": "assets/stages/stage-5-b.jpg",
+   "thumb": "assets/thumbs/stage-5.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.56424,
+     "y": 0.67824,
+     "rx": 0.05208,
+     "ry": 0.06019,
+     "label": {
+      "ko": "빨간 전화기",
+      "en": "Rotary phone",
+      "ja": "電話機"
+     }
+    },
+    {
+     "x": 0.23047,
+     "y": 0.45891,
+     "rx": 0.03689,
+     "ry": 0.04688,
+     "label": {
+      "ko": "브라운관 TV",
+      "en": "CRT TV",
+      "ja": "ブラウン管テレビ"
+     }
+    },
+    {
+     "x": 0.71094,
+     "y": 0.44271,
+     "rx": 0.03559,
+     "ry": 0.03472,
+     "label": {
+      "ko": "뽑기 알",
+      "en": "Gumballs",
+      "ja": "ガチャガチャの玉"
+     }
+    },
+    {
+     "x": 0.90799,
+     "y": 0.761,
+     "rx": 0.08681,
+     "ry": 0.08854,
+     "label": {
+      "ko": "붐박스",
+      "en": "Boombox",
+      "ja": "ラジカセ"
+     }
+    },
+    {
+     "x": 0.58203,
+     "y": 0.39178,
+     "rx": 0.03429,
+     "ry": 0.04572,
+     "label": {
+      "ko": "창가 화분",
+      "en": "Windowsill plant",
+      "ja": "窓辺の鉢植え"
+     }
+    },
+    {
+     "x": 0.32943,
+     "y": 0.70023,
+     "rx": 0.09592,
+     "ry": 0.12037,
+     "label": {
+      "ko": "빈백 의자",
+      "en": "Bean bag chair",
+      "ja": "ビーズクッション"
+     }
+    },
+    {
+     "x": 0.25521,
+     "y": 0.74595,
+     "rx": 0.05556,
+     "ry": 0.06308,
+     "label": {
+      "ko": "만화 더미 위 고양이",
+      "en": "Cat on the comics",
+      "ja": "本の上の猫"
+     }
+    },
+    {
+     "x": 0.3355,
+     "y": 0.39294,
+     "rx": 0.04644,
+     "ry": 0.05845,
+     "label": {
+      "ko": "오락실 화면",
+      "en": "Arcade screen",
+      "ja": "アーケードの画面"
+     }
+    },
+    {
+     "x": 0.33811,
+     "y": 0.2147,
+     "rx": 0.03082,
+     "ry": 0.04456,
+     "label": {
+      "ko": "벽시계",
+      "en": "Wall clock",
+      "ja": "壁掛け時計"
+     }
+    },
+    {
+     "x": 0.2105,
+     "y": 0.26736,
+     "rx": 0.03863,
+     "ry": 0.07639,
+     "label": {
+      "ko": "로봇 포스터",
+      "en": "Robot poster",
+      "ja": "ロボットのポスター"
+     }
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "chapter": 1,
+   "theme": "spacestation",
+   "difficulty": {
+    "level": 5,
+    "label": {
+     "ko": "고급",
+     "en": "Hard",
+     "ja": "上級"
+    }
+   },
+   "title": {
+    "ko": "우주 정거장 전망대",
+    "en": "Space Station Observatory",
+    "ja": "宇宙ステーションの展望台"
+   },
+   "subtitle": {
+    "ko": "지구가 내려다보이는 전망대의 고요한 한때",
+    "en": "A quiet moment in the observation deck above Earth",
+    "ja": "地球を見下ろす展望台の静かなひととき"
+   },
+   "imageA": "assets/stages/stage-6-a.jpg",
+   "imageB": "assets/stages/stage-6-b.jpg",
+   "thumb": "assets/thumbs/stage-6.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.55165,
+     "y": 0.63715,
+     "rx": 0.03255,
+     "ry": 0.04109,
+     "label": {
+      "ko": "떠 있는 머그컵",
+      "en": "Floating mug",
+      "ja": "浮かぶマグカップ"
+     }
+    },
+    {
+     "x": 0.75347,
+     "y": 0.79109,
+     "rx": 0.02778,
+     "ry": 0.03472,
+     "label": {
+      "ko": "쿠키 접시",
+      "en": "Cookie tray",
+      "ja": "クッキーのトレー"
+     }
+    },
+    {
+     "x": 0.47179,
+     "y": 0.27257,
+     "rx": 0.03776,
+     "ry": 0.0515,
+     "label": {
+      "ko": "창밖 달",
+      "en": "Moon outside",
+      "ja": "窓の月"
+     }
+    },
+    {
+     "x": 0.33637,
+     "y": 0.7309,
+     "rx": 0.03342,
+     "ry": 0.04456,
+     "label": {
+      "ko": "화분의 꽃",
+      "en": "Potted flower",
+      "ja": "鉢植えの花"
+     }
+    },
+    {
+     "x": 0.34592,
+     "y": 0.31539,
+     "rx": 0.04644,
+     "ry": 0.05845,
+     "label": {
+      "ko": "인공위성",
+      "en": "Satellite",
+      "ja": "人工衛星"
+     }
+    },
+    {
+     "x": 0.07812,
+     "y": 0.94387,
+     "rx": 0.08854,
+     "ry": 0.06887,
+     "label": {
+      "ko": "공구함",
+      "en": "Toolbox",
+      "ja": "工具箱"
+     }
+    },
+    {
+     "x": 0.41189,
+     "y": 0.76157,
+     "rx": 0.05078,
+     "ry": 0.10069,
+     "label": {
+      "ko": "우주 고양이",
+      "en": "Space cat",
+      "ja": "宇宙猫"
+     }
+    },
+    {
+     "x": 0.73828,
+     "y": 0.58738,
+     "rx": 0.05252,
+     "ry": 0.08854,
+     "label": {
+      "ko": "도우미 로봇",
+      "en": "Helper robot",
+      "ja": "お手伝いロボット"
+     }
+    },
+    {
+     "x": 0.09983,
+     "y": 0.20428,
+     "rx": 0.0651,
+     "ry": 0.08044,
+     "label": {
+      "ko": "천장 화면",
+      "en": "Ceiling screen",
+      "ja": "天井のモニター"
+     }
+    },
+    {
+     "x": 0.73655,
+     "y": 0.3287,
+     "rx": 0.03342,
+     "ry": 0.19444,
+     "label": {
+      "ko": "사다리",
+      "en": "Ladder",
+      "ja": "はしご"
+     }
+    }
+   ]
+  }
+ ]
+}

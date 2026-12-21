@@ -1,0 +1,17 @@
+{
+  "name": "스팟온 SPOT ON — 틀린그림찾기",
+  "short_name": "스팟온",
+  "description": "두 그림에서 서로 다른 10곳을 찾아보세요. 100% 무료 · 광고 0 · 가입 0.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0f24",
+  "theme_color": "#0b1024",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

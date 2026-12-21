@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>스팟온 SPOT ON · 틀린그림찾기</title>
+<meta name="description" content="두 그림에서 서로 다른 10곳을 찾아보세요. 100% 무료 · 광고 0 · 가입 0 · DAONSOFT">
+<meta name="theme-color" content="#0b1024">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="스팟온 SPOT ON · 틀린그림찾기">
+<meta property="og:description" content="두 그림에서 서로 다른 10곳을 찾아보세요. 하루의 작은 두뇌 산책.">
+<meta property="og:image" content="assets/og-spot.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preload" href="assets/fonts/jua-subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    <span class="grain"></span>
+  </div>
+
+  <!-- ============ TITLE ============ -->
+  <section id="screen-title" class="screen active" aria-label="Title">
+    <div class="tools tools-abs">
+      <div class="lang-seg" role="group" aria-label="Language">
+        <button class="lang-btn" data-lang="ko">KO</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ja">JA</button>
+      </div>
+      <button class="icon-btn act-bgm" data-act="bgm" aria-label="BGM"><span class="ico">🎵</span></button>
+      <button class="icon-btn act-sfx" data-act="sfx" aria-label="SFX"><span class="ico">🔊</span></button>
+    </div>
+
+    <div class="hero">
+      <div class="hero-cards" aria-hidden="true">
+        <div class="hero-card hc-a"><img src="assets/thumbs/stage-3.jpg" alt="" draggable="false"></div>
+        <div class="hero-card hc-b"><img src="assets/thumbs/stage-5.jpg" alt="" draggable="false"></div>
+        <span class="hero-spot s1"></span>
+        <span class="hero-spot s2"></span>
+        <span class="hero-lens" aria-hidden="true"><i class="hl-glass"></i><i class="hl-handle"></i></span>
+      </div>
+      <div class="logo-wrap">
+        <h1 class="logo" aria-label="SPOT ON"><span class="lg-spot">SPOT</span><span class="lg-on">ON</span></h1>
+        <p class="logo-sub" data-i18n="logoSub">틀린그림찾기</p>
+      </div>
+      <p class="tagline" data-i18n="tagline"></p>
+    </div>
+
+    <div class="title-actions">
+      <button id="btnStart" class="btn btn-primary btn-xl" type="button">
+        <span class="btn-play">▶</span><span data-i18n="start"></span>
+      </button>
+      <p class="title-meta" id="titleMeta"></p>
+    </div>
+    <footer class="footer" data-i18n="footer"></footer>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section id="screen-gallery" class="screen" aria-label="Stages">
+    <header class="bar">
+      <button class="icon-btn" id="btnGalBack" type="button" aria-label="Back">←</button>
+      <div class="bar-title">
+        <h2 data-i18n="galleryTitle"></h2>
+        <span class="gal-progress" id="galProgress"></span>
+      </div>
+      <div class="tools">
+        <div class="lang-seg" role="group" aria-label="Language">
+          <button class="lang-btn" data-lang="ko">KO</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ja">JA</button>
+        </div>
+        <button class="icon-btn act-bgm" data-act="bgm" aria-label="BGM"><span class="ico">🎵</span></button>
+        <button class="icon-btn act-sfx" data-act="sfx" aria-label="SFX"><span class="ico">🔊</span></button>
+      </div>
+    </header>
+
+    <div class="mode-row">
+      <div class="seg" id="modeSeg" role="tablist">
+        <button class="seg-btn" data-mode="heal" type="button">🌿 <span data-i18n="modeHeal"></span></button>
+        <button class="seg-btn" data-mode="challenge" type="button">🔥 <span data-i18n="modeChallenge"></span></button>
+      </div>
+      <span class="mode-desc" id="modeDesc"></span>
+    </div>
+
+    <main class="gallery-scroll" id="galleryScroll">
+      <div id="galleryChapters"></div>
+      <p class="coming" id="comingNote"></p>
+    </main>
+    <footer class="footer" data-i18n="footer"></footer>
+  </section>
+
+  <!-- ============ PLAY ============ -->
+  <section id="screen-play" class="screen" aria-label="Play">
+    <header class="bar pbar">
+      <button class="icon-btn" id="btnPlayBack" type="button" aria-label="Back">←</button>
+      <div class="bar-title">
+        <span class="stage-chip" id="pStageNo"></span>
+        <h2 id="pStageName"></h2>
+      </div>
+      <div class="tools">
+        <div class="lang-seg" role="group" aria-label="Language">
+          <button class="lang-btn" data-lang="ko">KO</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ja">JA</button>
+        </div>
+        <button class="icon-btn act-bgm" data-act="bgm" aria-label="BGM"><span class="ico">🎵</span></button>
+        <button class="icon-btn act-sfx" data-act="sfx" aria-label="SFX"><span class="ico">🔊</span></button>
+      </div>
+    </header>
+
+    <div class="pstatus">
+      <div class="prog">
+        <span class="prog-txt" id="pCount">0 / 10</span>
+        <div class="pips" id="pDots"></div>
+      </div>
+      <div class="chal" id="challengeBox">
+        <span class="timer" id="pTimer">⏱ 02:30</span>
+        <span class="hearts" id="pHearts"></span>
+      </div>
+      <button class="btn btn-hint" id="btnHint" type="button">💡 <span data-i18n="hint"></span> <b id="pHintCount">4</b></button>
+    </div>
+
+    <main class="stage-area" id="stageArea">
+      <div class="panel" id="panelA" data-side="a">
+        <div class="zoom-layer" id="layerA">
+          <img id="imgA" alt="" draggable="false">
+          <div class="overlay" id="overlayA"></div>
+        </div>
+        <span class="side-tag">A</span>
+      </div>
+      <div class="panel" id="panelB" data-side="b">
+        <div class="zoom-layer" id="layerB">
+          <img id="imgB" alt="" draggable="false">
+          <div class="overlay" id="overlayB"></div>
+        </div>
+        <span class="side-tag">B</span>
+      </div>
+      <div class="toast" id="toast" role="status"></div>
+    </main>
+
+    <div class="pfoot">
+      <div class="zoom-ctrl">
+        <button class="zoom-btn" data-zoom="1" type="button">1×</button>
+        <button class="zoom-btn" data-zoom="2" type="button">2×</button>
+        <span class="zoom-pct" id="zoomPct">100%</span>
+      </div>
+      <div class="found-chips" id="foundChips"></div>
+    </div>
+    <footer class="footer" data-i18n="footer"></footer>
+  </section>
+
+  <!-- ============ MODAL ============ -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
+    <div class="modal-card" id="modalCard"></div>
+  </div>
+
+  <div id="fatal" class="fatal hidden"></div>
+</div>
+
+<script src="js/i18n.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
