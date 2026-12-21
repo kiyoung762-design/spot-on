@@ -35,6 +35,22 @@
     11,
     12
    ]
+  },
+  {
+   "id": 3,
+   "title": {
+    "ko": "챕터 3 · 직업과 일상",
+    "en": "Chapter 3 · Work & Daily Life",
+    "ja": "チャプター3・仕事と日常"
+   },
+   "stages": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
   }
  ],
  "stages": [
@@ -1738,6 +1754,858 @@
       "ko": "초록 망원경",
       "en": "Green telescope",
       "ja": "緑の望遠鏡"
+     }
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "chapter": 3,
+   "theme": "vetclinic",
+   "difficulty": {
+    "level": 2,
+    "label": {
+     "ko": "초중급",
+     "en": "Easy+",
+     "ja": "初中級"
+    }
+   },
+   "title": {
+    "ko": "햇살 가득 동물병원 진료실",
+    "en": "Sunny Veterinary Clinic Exam Room",
+    "ja": "陽だまりの動物病院の診察室"
+   },
+   "subtitle": {
+    "ko": "강아지와 고양이, 알록달록 장난감이 가득한 따뜻한 진료실",
+    "en": "A warm exam room full of puppies, cats and colorful toys",
+    "ja": "犬と猫、カラフルなおもちゃがあふれる温かな診察室"
+   },
+   "imageA": "assets/stages/stage-13-a.jpg",
+   "imageB": "assets/stages/stage-13-b.jpg",
+   "thumb": "assets/thumbs/stage-13.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.5204,
+     "y": 0.49537,
+     "rx": 0.03168,
+     "ry": 0.03472,
+     "label": {
+      "ko": "파란 목걸이",
+      "en": "Blue collar",
+      "ja": "青い首輪"
+     }
+    },
+    {
+     "x": 0.17101,
+     "y": 0.12095,
+     "rx": 0.04948,
+     "ry": 0.06887,
+     "label": {
+      "ko": "빨간 벽시계",
+      "en": "Red wall clock",
+      "ja": "赤い掛け時計"
+     }
+    },
+    {
+     "x": 0.21181,
+     "y": 0.42535,
+     "rx": 0.04167,
+     "ry": 0.08854,
+     "label": {
+      "ko": "빨간 스탠드",
+      "en": "Red desk lamp",
+      "ja": "赤いデスクランプ"
+     }
+    },
+    {
+     "x": 0.09679,
+     "y": 0.89005,
+     "rx": 0.05512,
+     "ry": 0.08218,
+     "label": {
+      "ko": "빨간 장화",
+      "en": "Red rain boots",
+      "ja": "赤い長靴"
+     }
+    },
+    {
+     "x": 0.85286,
+     "y": 0.29514,
+     "rx": 0.03689,
+     "ry": 0.05671,
+     "label": {
+      "ko": "파란 곰인형",
+      "en": "Blue teddy bear",
+      "ja": "青いぬいぐるみのクマ"
+     }
+    },
+    {
+     "x": 0.7322,
+     "y": 0.49306,
+     "rx": 0.0803,
+     "ry": 0.04282,
+     "label": {
+      "ko": "파란 방석",
+      "en": "Blue cat cushion",
+      "ja": "青いクッション"
+     }
+    },
+    {
+     "x": 0.62847,
+     "y": 0.64931,
+     "rx": 0.03559,
+     "ry": 0.03472,
+     "label": {
+      "ko": "파란 붕대 롤",
+      "en": "Blue bandage roll",
+      "ja": "青い包帯ロール"
+     }
+    },
+    {
+     "x": 0.49609,
+     "y": 0.91609,
+     "rx": 0.04644,
+     "ry": 0.04803,
+     "label": {
+      "ko": "파란 식기 그릇",
+      "en": "Blue food bowl",
+      "ja": "青いエサ皿"
+     }
+    },
+    {
+     "x": 0.90408,
+     "y": 0.40799,
+     "rx": 0.03255,
+     "ry": 0.04919,
+     "label": {
+      "ko": "초록 그릇 세트",
+      "en": "Green bowl stack",
+      "ja": "緑の器セット"
+     }
+    },
+    {
+     "x": 0.89583,
+     "y": 0.82986,
+     "rx": 0.05122,
+     "ry": 0.0463,
+     "label": {
+      "ko": "파란 슬리퍼",
+      "en": "Blue slippers",
+      "ja": "青いスリッパ"
+     }
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "chapter": 3,
+   "theme": "woodshop",
+   "difficulty": {
+    "level": 2,
+    "label": {
+     "ko": "초중급",
+     "en": "Easy+",
+     "ja": "初中級"
+    }
+   },
+   "title": {
+    "ko": "나무 향 가득한 목공 작업실",
+    "en": "Cozy Carpentry Workshop",
+    "ja": "木の香りただよう木工工房"
+   },
+   "subtitle": {
+    "ko": "대패와 톱, 나무 조각이 어우러진 아늑한 공방",
+    "en": "A snug workshop of hand planes, saws and curly wood shavings",
+    "ja": "かんなやノコギリ、木くずがなじむ居心地のよい工房"
+   },
+   "imageA": "assets/stages/stage-14-a.jpg",
+   "imageB": "assets/stages/stage-14-b.jpg",
+   "thumb": "assets/thumbs/stage-14.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.05035,
+     "y": 0.47975,
+     "rx": 0.06076,
+     "ry": 0.2066,
+     "label": {
+      "ko": "파란 앞치마",
+      "en": "Blue apron",
+      "ja": "青いエプロン"
+     }
+    },
+    {
+     "x": 0.27474,
+     "y": 0.72975,
+     "rx": 0.06207,
+     "ry": 0.04572,
+     "label": {
+      "ko": "파란 나무 의자",
+      "en": "Blue stool seat",
+      "ja": "青い丸椅子"
+     }
+    },
+    {
+     "x": 0.53559,
+     "y": 0.57234,
+     "rx": 0.07465,
+     "ry": 0.03472,
+     "label": {
+      "ko": "빨간 톱 손잡이",
+      "en": "Red saw handle",
+      "ja": "赤いノコギリの柄"
+     }
+    },
+    {
+     "x": 0.87196,
+     "y": 0.42708,
+     "rx": 0.04991,
+     "ry": 0.03935,
+     "label": {
+      "ko": "빨간 새집 지붕",
+      "en": "Red birdhouse roof",
+      "ja": "赤い巣箱の屋根"
+     }
+    },
+    {
+     "x": 0.80252,
+     "y": 0.46875,
+     "rx": 0.02734,
+     "ry": 0.03472,
+     "label": {
+      "ko": "파란 돛 모형배",
+      "en": "Blue toy sailboat",
+      "ja": "青い帆の模型船"
+     }
+    },
+    {
+     "x": 0.92882,
+     "y": 0.50694,
+     "rx": 0.04427,
+     "ry": 0.04282,
+     "label": {
+      "ko": "파란 나무 그릇",
+      "en": "Blue wooden bowl",
+      "ja": "青い木の器"
+     }
+    },
+    {
+     "x": 0.74349,
+     "y": 0.6684,
+     "rx": 0.03602,
+     "ry": 0.04572,
+     "label": {
+      "ko": "파란 머그컵",
+      "en": "Blue mug",
+      "ja": "青いマグカップ"
+     }
+    },
+    {
+     "x": 0.61719,
+     "y": 0.11806,
+     "rx": 0.03125,
+     "ry": 0.04398,
+     "label": {
+      "ko": "빨간 벽시계",
+      "en": "Red wall clock",
+      "ja": "赤い掛け時計"
+     }
+    },
+    {
+     "x": 0.88368,
+     "y": 0.7581,
+     "rx": 0.04601,
+     "ry": 0.05671,
+     "label": {
+      "ko": "빨간 물뿌리개",
+      "en": "Red watering can",
+      "ja": "赤いじょうろ"
+     }
+    },
+    {
+     "x": 0.09288,
+     "y": 0.94097,
+     "rx": 0.1033,
+     "ry": 0.07176,
+     "label": {
+      "ko": "파란 고양이 담요",
+      "en": "Blue cat blanket",
+      "ja": "青い猫の毛布"
+     }
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "chapter": 3,
+   "theme": "flowershop",
+   "difficulty": {
+    "level": 2,
+    "label": {
+     "ko": "초중급",
+     "en": "Easy+",
+     "ja": "初中級"
+    }
+   },
+   "title": {
+    "ko": "알록달록 동네 꽃집",
+    "en": "Colorful Neighborhood Flower Shop",
+    "ja": "色とりどりの街の花屋さん"
+   },
+   "subtitle": {
+    "ko": "화병과 꽃다발, 물뿌리개가 가득한 화사한 플라워숍",
+    "en": "A bright flower shop brimming with bouquets, vases and watering cans",
+    "ja": "花瓶や花束、じょうろがあふれる明るいフラワーショップ"
+   },
+   "imageA": "assets/stages/stage-15-a.jpg",
+   "imageB": "assets/stages/stage-15-b.jpg",
+   "thumb": "assets/thumbs/stage-15.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.87891,
+     "y": 0.50405,
+     "rx": 0.06641,
+     "ry": 0.10706,
+     "label": {
+      "ko": "분홍 꽃 진열장",
+      "en": "Pink display cabinet",
+      "ja": "ピンクの陳列棚"
+     }
+    },
+    {
+     "x": 0.91667,
+     "y": 0.84838,
+     "rx": 0.06163,
+     "ry": 0.06019,
+     "label": {
+      "ko": "회색 고양이",
+      "en": "Gray cat",
+      "ja": "灰色の猫"
+     }
+    },
+    {
+     "x": 0.14062,
+     "y": 0.89294,
+     "rx": 0.05729,
+     "ry": 0.05845,
+     "label": {
+      "ko": "파란 장미",
+      "en": "Blue roses",
+      "ja": "青いバラ"
+     }
+    },
+    {
+     "x": 0.773,
+     "y": 0.66493,
+     "rx": 0.05946,
+     "ry": 0.06655,
+     "label": {
+      "ko": "빨간 물뿌리개",
+      "en": "Red watering can",
+      "ja": "赤いじょうろ"
+     }
+    },
+    {
+     "x": 0.58333,
+     "y": 0.93808,
+     "rx": 0.04253,
+     "ry": 0.05613,
+     "label": {
+      "ko": "노란 호스",
+      "en": "Yellow garden hose",
+      "ja": "黄色いホース"
+     }
+    },
+    {
+     "x": 0.03863,
+     "y": 0.79167,
+     "rx": 0.03516,
+     "ry": 0.05556,
+     "label": {
+      "ko": "빨간 양동이",
+      "en": "Red sunflower bucket",
+      "ja": "赤いバケツ"
+     }
+    },
+    {
+     "x": 0.23351,
+     "y": 0.61111,
+     "rx": 0.05295,
+     "ry": 0.06713,
+     "label": {
+      "ko": "빨간 자전거",
+      "en": "Red bicycle",
+      "ja": "赤い自転車"
+     }
+    },
+    {
+     "x": 0.87717,
+     "y": 0.1522,
+     "rx": 0.02734,
+     "ry": 0.05382,
+     "label": {
+      "ko": "파란 등불",
+      "en": "Blue lantern",
+      "ja": "青いランタン"
+     }
+    },
+    {
+     "x": 0.9145,
+     "y": 0.22743,
+     "rx": 0.02604,
+     "ry": 0.05035,
+     "label": {
+      "ko": "빨간 유리병",
+      "en": "Red glass bottle",
+      "ja": "赤いガラス瓶"
+     }
+    },
+    {
+     "x": 0.59158,
+     "y": 0.39062,
+     "rx": 0.02734,
+     "ry": 0.0434,
+     "label": {
+      "ko": "빨간 벽시계",
+      "en": "Red wall clock",
+      "ja": "赤い掛け時計"
+     }
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "chapter": 3,
+   "theme": "recordshop",
+   "difficulty": {
+    "level": 3,
+    "label": {
+     "ko": "중급",
+     "en": "Medium",
+     "ja": "中級"
+    }
+   },
+   "title": {
+    "ko": "따뜻한 조명의 빈티지 레코드숍",
+    "en": "Warmly Lit Vintage Record Shop",
+    "ja": "あたたかな灯りのヴィンテージ・レコードショップ"
+   },
+   "subtitle": {
+    "ko": "턴테이블과 LP판, 포스터가 가득한 추억의 음반 가게",
+    "en": "A nostalgic record store packed with turntables, LPs and posters",
+    "ja": "ターンテーブルやLP盤、ポスターが並ぶ懐かしのレコード店"
+   },
+   "imageA": "assets/stages/stage-16-a.jpg",
+   "imageB": "assets/stages/stage-16-b.jpg",
+   "thumb": "assets/thumbs/stage-16.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.87587,
+     "y": 0.5735,
+     "rx": 0.04861,
+     "ry": 0.14525,
+     "label": {
+      "ko": "파란 기타",
+      "en": "Blue guitar",
+      "ja": "青いギター"
+     }
+    },
+    {
+     "x": 0.14931,
+     "y": 0.6331,
+     "rx": 0.04861,
+     "ry": 0.06019,
+     "label": {
+      "ko": "파란 체크 쿠션",
+      "en": "Blue plaid cushion",
+      "ja": "青いチェックのクッション"
+     }
+    },
+    {
+     "x": 0.56554,
+     "y": 0.13021,
+     "rx": 0.03689,
+     "ry": 0.05613,
+     "label": {
+      "ko": "파란 노을 포스터",
+      "en": "Blue sunset poster",
+      "ja": "青い夕焼けのポスター"
+     }
+    },
+    {
+     "x": 0.93186,
+     "y": 0.37153,
+     "rx": 0.04731,
+     "ry": 0.05093,
+     "label": {
+      "ko": "초록 스탠드 갓",
+      "en": "Green lamp shade",
+      "ja": "緑のランプシェード"
+     }
+    },
+    {
+     "x": 0.03776,
+     "y": 0.76447,
+     "rx": 0.03863,
+     "ry": 0.04803,
+     "label": {
+      "ko": "빨간 찻주전자",
+      "en": "Red teapot",
+      "ja": "赤いティーポット"
+     }
+    },
+    {
+     "x": 0.14106,
+     "y": 0.15394,
+     "rx": 0.03342,
+     "ry": 0.04514,
+     "label": {
+      "ko": "분홍 지구본",
+      "en": "Pink globe",
+      "ja": "ピンクの地球儀"
+     }
+    },
+    {
+     "x": 0.80599,
+     "y": 0.46296,
+     "rx": 0.03082,
+     "ry": 0.04398,
+     "label": {
+      "ko": "파란 책장 시계",
+      "en": "Blue shelf clock",
+      "ja": "青い棚の時計"
+     }
+    },
+    {
+     "x": 0.7704,
+     "y": 0.739,
+     "rx": 0.02648,
+     "ry": 0.0897,
+     "label": {
+      "ko": "빨간 우산",
+      "en": "Red umbrella",
+      "ja": "赤い傘"
+     }
+    },
+    {
+     "x": 0.51345,
+     "y": 0.50521,
+     "rx": 0.03168,
+     "ry": 0.04572,
+     "label": {
+      "ko": "빨간 헤드폰",
+      "en": "Red headphones",
+      "ja": "赤いヘッドホン"
+     }
+    },
+    {
+     "x": 0.61024,
+     "y": 0.28356,
+     "rx": 0.03819,
+     "ry": 0.03588,
+     "label": {
+      "ko": "빨간 라디오",
+      "en": "Red radio",
+      "ja": "赤いラジオ"
+     }
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "chapter": 3,
+   "theme": "hairsalon",
+   "difficulty": {
+    "level": 3,
+    "label": {
+     "ko": "중급",
+     "en": "Medium",
+     "ja": "中級"
+    }
+   },
+   "title": {
+    "ko": "레트로 감성 아늑한 헤어살롱",
+    "en": "Cozy Retro Hair Salon",
+    "ja": "レトロな雰囲気の居心地よいヘアサロン"
+   },
+   "subtitle": {
+    "ko": "거울과 드라이어, 초록 의자가 반짝이는 미용실",
+    "en": "A charming salon glinting with mirrors, dryers and mint-green chairs",
+    "ja": "鏡やドライヤー、緑の椅子が並ぶ美容室"
+   },
+   "imageA": "assets/stages/stage-17-a.jpg",
+   "imageB": "assets/stages/stage-17-b.jpg",
+   "thumb": "assets/thumbs/stage-17.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.29036,
+     "y": 0.71412,
+     "rx": 0.10547,
+     "ry": 0.14931,
+     "label": {
+      "ko": "분홍 살롱 의자",
+      "en": "Pink salon chair",
+      "ja": "ピンクのチェア"
+     }
+    },
+    {
+     "x": 0.54601,
+     "y": 0.53414,
+     "rx": 0.04948,
+     "ry": 0.07465,
+     "label": {
+      "ko": "파란 살롱 의자",
+      "en": "Blue salon chair",
+      "ja": "青いチェア"
+     }
+    },
+    {
+     "x": 0.04774,
+     "y": 0.9485,
+     "rx": 0.05469,
+     "ry": 0.06424,
+     "label": {
+      "ko": "파란 화분",
+      "en": "Blue plant pot",
+      "ja": "青い植木鉢"
+     }
+    },
+    {
+     "x": 0.94531,
+     "y": 0.85069,
+     "rx": 0.03299,
+     "ry": 0.11111,
+     "label": {
+      "ko": "파란 우산",
+      "en": "Blue umbrella",
+      "ja": "青い傘"
+     }
+    },
+    {
+     "x": 0.21137,
+     "y": 0.41898,
+     "rx": 0.03602,
+     "ry": 0.05208,
+     "label": {
+      "ko": "빨간 드라이어",
+      "en": "Red hood dryer",
+      "ja": "赤いヘアドライヤー"
+     }
+    },
+    {
+     "x": 0.69748,
+     "y": 0.70486,
+     "rx": 0.05078,
+     "ry": 0.03704,
+     "label": {
+      "ko": "파란 잡지",
+      "en": "Blue magazine",
+      "ja": "青い雑誌"
+     }
+    },
+    {
+     "x": 0.77257,
+     "y": 0.61921,
+     "rx": 0.04253,
+     "ry": 0.03704,
+     "label": {
+      "ko": "주황 고양이",
+      "en": "Orange cat",
+      "ja": "オレンジ色の猫"
+     }
+    },
+    {
+     "x": 0.77474,
+     "y": 0.21007,
+     "rx": 0.03863,
+     "ry": 0.0515,
+     "label": {
+      "ko": "파란 벽시계",
+      "en": "Blue wall clock",
+      "ja": "青い掛け時計"
+     }
+    },
+    {
+     "x": 0.50825,
+     "y": 0.39757,
+     "rx": 0.02604,
+     "ry": 0.04572,
+     "label": {
+      "ko": "파란 수건",
+      "en": "Blue towel",
+      "ja": "青いタオル"
+     }
+    },
+    {
+     "x": 0.84809,
+     "y": 0.32465,
+     "rx": 0.0434,
+     "ry": 0.03993,
+     "label": {
+      "ko": "빨간 라디오",
+      "en": "Red radio",
+      "ja": "赤いラジオ"
+     }
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "chapter": 3,
+   "theme": "pottery",
+   "difficulty": {
+    "level": 4,
+    "label": {
+     "ko": "중상급",
+     "en": "Medium+",
+     "ja": "中上級"
+    }
+   },
+   "title": {
+    "ko": "햇살 드는 도자기 공방",
+    "en": "Sunlit Pottery Studio",
+    "ja": "陽射し差し込む陶芸工房"
+   },
+   "subtitle": {
+    "ko": "물레와 찻잔, 꽃병이 가지런히 놓인 세라믹 스튜디오",
+    "en": "A ceramic studio lined with a pottery wheel, teacups and vases",
+    "ja": "ろくろや湯呑み、花瓶が並ぶセラミック工房"
+   },
+   "imageA": "assets/stages/stage-18-a.jpg",
+   "imageB": "assets/stages/stage-18-b.jpg",
+   "thumb": "assets/thumbs/stage-18.jpg",
+   "size": [
+    1152,
+    864
+   ],
+   "spots": [
+    {
+     "x": 0.8724,
+     "y": 0.40509,
+     "rx": 0.04253,
+     "ry": 0.18171,
+     "label": {
+      "ko": "파란 앞치마",
+      "en": "Blue apron",
+      "ja": "青いエプロン"
+     }
+    },
+    {
+     "x": 0.17274,
+     "y": 0.90162,
+     "rx": 0.07552,
+     "ry": 0.06713,
+     "label": {
+      "ko": "주황 고양이",
+      "en": "Orange cat",
+      "ja": "オレンジ色の猫"
+     }
+    },
+    {
+     "x": 0.04948,
+     "y": 0.82523,
+     "rx": 0.05816,
+     "ry": 0.11227,
+     "label": {
+      "ko": "파란 나무 의자",
+      "en": "Blue wooden stool",
+      "ja": "青い木の椅子"
+     }
+    },
+    {
+     "x": 0.3724,
+     "y": 0.81655,
+     "rx": 0.05642,
+     "ry": 0.07234,
+     "label": {
+      "ko": "파란 수건",
+      "en": "Blue towel",
+      "ja": "青いタオル"
+     }
+    },
+    {
+     "x": 0.4783,
+     "y": 0.66377,
+     "rx": 0.04514,
+     "ry": 0.04919,
+     "label": {
+      "ko": "파란 물레 그릇",
+      "en": "Blue wheel bowl",
+      "ja": "青いろくろの器"
+     }
+    },
+    {
+     "x": 0.55252,
+     "y": 0.85127,
+     "rx": 0.05339,
+     "ry": 0.07812,
+     "label": {
+      "ko": "빨간 양동이",
+      "en": "Red bucket",
+      "ja": "赤いバケツ"
+     }
+    },
+    {
+     "x": 0.26215,
+     "y": 0.60417,
+     "rx": 0.04601,
+     "ry": 0.04398,
+     "label": {
+      "ko": "파란 벤치 수건",
+      "en": "Blue bench towel",
+      "ja": "青いベンチのタオル"
+     }
+    },
+    {
+     "x": 0.66927,
+     "y": 0.12731,
+     "rx": 0.02951,
+     "ry": 0.04745,
+     "label": {
+      "ko": "파란 물주전자",
+      "en": "Blue ceramic jug",
+      "ja": "青い陶器の水差し"
+     }
+    },
+    {
+     "x": 0.32161,
+     "y": 0.23438,
+     "rx": 0.02734,
+     "ry": 0.03472,
+     "label": {
+      "ko": "파란 화분",
+      "en": "Blue hanging pot",
+      "ja": "青い吊り鉢"
+     }
+    },
+    {
+     "x": 0.80339,
+     "y": 0.20312,
+     "rx": 0.02604,
+     "ry": 0.03472,
+     "label": {
+      "ko": "빨간 벽시계",
+      "en": "Red wall clock",
+      "ja": "赤い掛け時計"
      }
     }
    ]
