@@ -5,7 +5,7 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
-  var KEYS = { lang: 'spot_lang', bgm: 'spot_bgm', sfx: 'spot_sfx', mode: 'spot_mode', progress: 'spot_progress_v2' };
+  var KEYS = { lang: 'spot_lang', bgm: 'spot_bgm', sfx: 'spot_sfx', mode: 'spot_mode', progress: 'spot_progress_v2', unlockAll: 'spot_unlock_all' };
   function load(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
@@ -23,6 +23,7 @@
     sfx: load(KEYS.sfx, true) !== false,
     mode: load(KEYS.mode, 'heal') === 'challenge' ? 'challenge' : 'heal',
     progress: load(KEYS.progress, {}) || {},
+    unlockAll: load(KEYS.unlockAll, false) === true,
     screen: 'title',
     stage: null, spots: [], found: [],
     hintsLeft: CFG.HINTS, hearts: CFG.HEARTS, mistakes: 0, hintsUsed: 0,
@@ -40,7 +41,8 @@
   ['screen-title', 'screen-gallery', 'screen-play', 'stageArea', 'panelA', 'panelB', 'layerA', 'layerB',
     'imgA', 'imgB', 'overlayA', 'overlayB', 'pStageNo', 'pStageName', 'pCount', 'pDots', 'pTimer', 'pHearts',
     'btnHint', 'pHintCount', 'challengeBox', 'zoomPct', 'foundChips', 'toast', 'modal', 'modalCard', 'confetti',
-    'galleryChapters', 'galProgress', 'modeSeg', 'modeDesc', 'titleMeta', 'comingNote', 'fatal', 'galleryScroll'
+    'galleryChapters', 'galProgress', 'modeSeg', 'modeDesc', 'titleMeta', 'comingNote', 'fatal', 'galleryScroll',
+    'gallerySummary', 'comingCard', 'galToast'
   ].forEach(function (id) { el[id] = document.getElementById(id); });
 
   /* ---------- i18n ---------- */
@@ -108,6 +110,33 @@
     S.stages.forEach(function (st) { var p = S.progress[st.id]; if (p && p.stars > 0) c++; });
     return c;
   }
+  function isCleared(id) { var p = S.progress[id]; return !!(p && p.stars > 0); }
+  function totalStars() {
+    var n = 0;
+    S.stages.forEach(function (st) { var p = S.progress[st.id]; if (p && p.stars) n += p.stars; });
+    return n;
+  }
+  function firstUnclearedId() {
+    for (var i = 0; i < S.stages.length; i++) { var id = S.stages[i].id; if (!isCleared(id)) return id; }
+    return null;
+  }
+  // Sequential unlock: cleared stages, stage 1 and the one next playable stage stay open
+  function isUnlocked(st) {
+    if (S.unlockAll) return true;
+    if (st.id === 1 || isCleared(st.id)) return true;
+    return st.id === firstUnclearedId();
+  }
+  function teaserOf(id) {
+    var d = window.SPOT_TEASERS || {};
+    var tt = d[id];
+    return tt ? (tt[S.lang] || tt.ko || tt.en || '') : '';
+  }
+  function galToast(msg) {
+    var n = el.galToast; if (!n) return;
+    n.textContent = msg; n.classList.add('show');
+    if (S.galToastTimer) clearTimeout(S.galToastTimer);
+    S.galToastTimer = setTimeout(function () { n.classList.remove('show'); }, 2000);
+  }
   function openGallery() {
     showScreen('gallery');
     renderGallery();
@@ -118,12 +147,51 @@
     for (var i = 1; i <= 3; i++) out += '<i class="' + (i <= n ? 'on' : '') + '">★</i>';
     return '<span class="stars" aria-label="' + t('starAria', { n: n || 0 }) + '">' + out + '</span>';
   }
+  function renderSummary() {
+    var ts = totalStars(), mx = S.stages.length * 3;
+    var pct = mx ? Math.round(ts / mx * 100) : 0;
+    el.gallerySummary.innerHTML =
+      '<div class="gal-sum-card">' +
+        '<div class="gal-sum-top">' +
+          '<span class="gal-stars-val">' + esc(t('starCount', { s: ts, m: mx })) + '</span>' +
+          '<span class="gal-stars-lab">' + esc(t('starsLabel')) + '</span>' +
+          '<button id="btnUnlockToggle" class="unlock-toggle' + (S.unlockAll ? ' on' : '') + '" type="button" aria-pressed="' + (S.unlockAll ? 'true' : 'false') + '">' + esc(t(S.unlockAll ? 'seqUnlock' : 'unlockAll')) + '</button>' +
+        '</div>' +
+        '<div class="star-bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + mx + '" aria-valuenow="' + ts + '"><i style="width:' + pct + '%"></i></div>' +
+        '<div class="bonus-badge">' + esc(t('bonusBadge')) + '</div>' +
+      '</div>';
+  }
+  function renderComingCard() {
+    var remain = S.totalPlanned > S.stages.length ? S.totalPlanned - S.stages.length : 0;
+    if (!remain) { el.comingCard.innerHTML = ''; return; }
+    var ids = [20, 22, 24].filter(function (id) { return S.byId[id]; });
+    if (ids.length < 3) ids = S.stages.slice(-3).map(function (s) { return s.id; });
+    var tiles = ids.slice(0, 3).map(function (id, i) {
+      return '<span class="cc-tile cc-t' + (i + 1) + '"><img src="' + S.byId[id].thumb + '" alt="" draggable="false" loading="lazy"><i aria-hidden="true">🔒</i></span>';
+    }).join('');
+    el.comingCard.innerHTML =
+      '<section class="coming-card" aria-label="' + esc(t('comingTitle')) + '">' +
+        '<div class="cc-glow" aria-hidden="true"></div>' +
+        '<span class="cc-badge">✨ ' + esc(t('comingBadge')) + '</span>' +
+        '<div class="cc-tiles" aria-hidden="true">' + tiles + '</div>' +
+        '<h3 class="cc-title">' + esc(t('comingTitle')) + '</h3>' +
+        '<p class="cc-sub">' + esc(t('comingSub')) + '</p>' +
+        '<span class="cc-dots" aria-hidden="true"><i></i><i></i><i></i></span>' +
+      '</section>';
+  }
   function renderGallery() {
     el.galProgress.textContent = t('cleared', { c: clearedCount(), n: S.stages.length });
+    renderSummary();
     el.galleryChapters.innerHTML = '';
     S.chapters.forEach(function (ch) {
       var sec = document.createElement('section'); sec.className = 'chapter';
-      var h = document.createElement('h3'); h.className = 'chapter-title'; h.textContent = loc(ch.title); sec.appendChild(h);
+      var cStars = 0, cMax = ch.stages.length * 3;
+      ch.stages.forEach(function (id) { var p = S.progress[id]; if (p && p.stars) cStars += p.stars; });
+      var h = document.createElement('h3'); h.className = 'chapter-title';
+      h.innerHTML = '<span class="ch-name">' + esc(loc(ch.title)) + '</span><span class="ch-stars">' + esc(t('chStars', { s: cStars, m: cMax })) + '</span>';
+      sec.appendChild(h);
+      var sk = 'chStory' + (ch.id || 0), storyTxt = t(sk);
+      if (storyTxt && storyTxt !== sk) { var sp = document.createElement('p'); sp.className = 'chapter-story'; sp.textContent = storyTxt; sec.appendChild(sp); }
       var grid = document.createElement('div'); grid.className = 'grid';
       ch.stages.forEach(function (id) { var st = S.byId[id]; if (st) grid.appendChild(stageCard(st)); });
       sec.appendChild(grid); el.galleryChapters.appendChild(sec);
@@ -136,19 +204,43 @@
       rest.forEach(function (st) { grid2.appendChild(stageCard(st)); });
       el.galleryChapters.appendChild(grid2);
     }
+    renderComingCard();
     el.comingNote.textContent = S.totalPlanned > S.stages.length ? t('comingSoon', { n: S.totalPlanned }) : '';
     updateModeUI();
   }
   function stageCard(st) {
     var p = S.progress[st.id] || { stars: 0, best: null };
+    var locked = !isUnlocked(st);
+    var nextId = S.unlockAll ? null : firstUnclearedId();
+    var isNext = !locked && !isCleared(st.id) && st.id === nextId;
     var b = document.createElement('button');
-    b.type = 'button'; b.className = 'card' + (p.stars > 0 ? ' cleared' : '');
+    b.type = 'button';
+    b.className = 'card' + (p.stars > 0 ? ' cleared' : '') + (locked ? ' locked' : '') + (isNext ? ' next' : '');
     b.setAttribute('data-stage', st.id);
+    if (locked) b.setAttribute('data-locked', '1');
+    if (isNext) b.setAttribute('data-next', '1');
+    if (locked) {
+      b.setAttribute('aria-label', t('stageNo', { n: st.id }) + ' ' + t('lockedStage') + ' — ' + teaserOf(st.id));
+      b.innerHTML =
+        '<span class="card-thumb"><img src="' + st.thumb + '" alt="" draggable="false" loading="lazy" aria-hidden="true">' +
+        '<span class="card-no">' + st.id + '</span>' +
+        '<span class="card-lock" aria-hidden="true">🔒</span></span>' +
+        '<span class="card-info"><b class="card-title card-mystery">???</b>' +
+        '<span class="card-sub card-teaser">' + esc(teaserOf(st.id)) + '</span>' +
+        '<span class="card-foot"><span class="card-locked-tag">🔒 ' + esc(t('lockedStage')) + '</span></span></span>';
+      b.addEventListener('click', function () {
+        SpotAudio.unlock(); SpotAudio.sfx.click();
+        var need = nextId;
+        galToast(need ? t('unlockHint', { n: need }) : t('unlockHint', { n: Math.max(1, st.id - 1) }));
+      });
+      return b;
+    }
     b.setAttribute('aria-label', t('stageNo', { n: st.id }) + ' ' + loc(st.title));
     b.innerHTML =
       '<span class="card-thumb"><img src="' + st.thumb + '" alt="" draggable="false" loading="lazy">' +
       '<span class="card-no">' + st.id + '</span>' +
       (p.stars > 0 ? '<span class="card-check">✓</span>' : '') +
+      (isNext ? '<span class="card-next-chip">▶ ' + esc(t('nextChallenge')) + '</span>' : '') +
       '<span class="card-diff d' + st.difficulty.level + '">' + loc(st.difficulty.label) + '</span></span>' +
       '<span class="card-info"><b class="card-title">' + esc(loc(st.title)) + '</b>' +
       '<span class="card-sub">' + esc(loc(st.subtitle)) + '</span>' +
@@ -177,6 +269,13 @@
         S.mode = b.getAttribute('data-mode'); save(KEYS.mode, S.mode);
         SpotAudio.sfx.click(); updateModeUI();
       });
+    });
+    el.gallerySummary.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('#btnUnlockToggle') : null; if (!b) return;
+      S.unlockAll = !S.unlockAll; save(KEYS.unlockAll, S.unlockAll);
+      SpotAudio.unlock(); SpotAudio.sfx.click();
+      renderGallery();
+      galToast(t(S.unlockAll ? 'unlockAllToast' : 'seqUnlockToast'));
     });
   }
 
@@ -560,6 +659,16 @@
     vibrate([60, 60, 120]);
   }
 
+  function nextLineHtml(d) {
+    if (d.next && S.byId[d.next]) {
+      var nst = S.byId[d.next];
+      return '<div class="mc-next"><span class="mc-next-label">' + esc(t('nextStageLine', { title: loc(nst.title) })) + '</span>' +
+        '<em class="mc-next-teaser">' + esc(teaserOf(nst.id)) + '</em></div>';
+    }
+    return '<div class="mc-next mc-next-coming"><span class="mc-next-label">' + esc(t('nextChapterLine', { title: t('comingTitle') })) + '</span>' +
+      '<em class="mc-next-teaser">' + esc(t('comingSub')) + '</em></div>';
+  }
+
   function renderModal() {
     if (!S.modalKind || !S.modalData) return;
     var d = S.modalData, html = '';
@@ -578,8 +687,9 @@
         '</div>' +
         '<p class="mc-best">' + esc(t('bestLabel')) + ' <b>' + fmtTime(d.best) + '</b>' +
         (d.newRec ? ' <span class="badge-new">' + esc(t('newRecord')) + '</span>' : '') + '</p>' +
+        nextLineHtml(d) +
         '<div class="mc-actions">' +
-        (d.next ? '<button class="btn btn-primary" type="button" data-mc="next">' + esc(t('nextStage')) + ' →</button>' : '') +
+        (d.next ? '<button class="btn btn-primary btn-next" type="button" data-mc="next">' + esc(t('nextStage')) + ' →</button>' : '') +
         '<button class="btn btn-ghost" type="button" data-mc="retry">' + esc(t('retry')) + '</button>' +
         '<button class="btn btn-ghost" type="button" data-mc="gallery">' + esc(t('toGallery')) + '</button>' +
         '</div>';
